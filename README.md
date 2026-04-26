@@ -1,16 +1,18 @@
-## Hi there 👋
+# ¡Hola! Soy Gustavo 👋
 
-<!--
-**gustavodiaz-creator/gustavodiaz-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Sobre mí
+Soy estudiante de **Análisis y Desarrollo de Software en el SENA** y un apasionado por la eficiencia de procesos. 
+Vengo del mundo del emprendimiento, donde aprendí que la tecnología es la mejor herramienta para resolver problemas de negocio reales.
 
-Here are some ideas to get you started:
+- 🔭 Actualmente trabajando en: Proyectos de gestión de datos y lógica de programación.
+- 🌱 Aprendiendo: Java, SQL y metodologías ágiles (Scrum).
+- ⚡ Habilidad clave: Capacidad analítica para transformar procesos administrativos en código.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=f7df1e)
+![SQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
+
+## 📊 Estadísticas
+![Tus estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=gustavodiaz-creator&show_icons=true&theme=radical)
